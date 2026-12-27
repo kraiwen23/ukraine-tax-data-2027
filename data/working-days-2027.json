@@ -1,0 +1,98 @@
+[
+ {
+  "month": 1,
+  "month_uk": "січень",
+  "calendar_days": 31,
+  "working_days": 21,
+  "days_off": 10,
+  "hours_40h_week": 168
+ },
+ {
+  "month": 2,
+  "month_uk": "лютий",
+  "calendar_days": 28,
+  "working_days": 20,
+  "days_off": 8,
+  "hours_40h_week": 160
+ },
+ {
+  "month": 3,
+  "month_uk": "березень",
+  "calendar_days": 31,
+  "working_days": 23,
+  "days_off": 8,
+  "hours_40h_week": 184
+ },
+ {
+  "month": 4,
+  "month_uk": "квітень",
+  "calendar_days": 30,
+  "working_days": 22,
+  "days_off": 8,
+  "hours_40h_week": 176
+ },
+ {
+  "month": 5,
+  "month_uk": "травень",
+  "calendar_days": 31,
+  "working_days": 21,
+  "days_off": 10,
+  "hours_40h_week": 168
+ },
+ {
+  "month": 6,
+  "month_uk": "червень",
+  "calendar_days": 30,
+  "working_days": 22,
+  "days_off": 8,
+  "hours_40h_week": 176
+ },
+ {
+  "month": 7,
+  "month_uk": "липень",
+  "calendar_days": 31,
+  "working_days": 22,
+  "days_off": 9,
+  "hours_40h_week": 176
+ },
+ {
+  "month": 8,
+  "month_uk": "серпень",
+  "calendar_days": 31,
+  "working_days": 22,
+  "days_off": 9,
+  "hours_40h_week": 176
+ },
+ {
+  "month": 9,
+  "month_uk": "вересень",
+  "calendar_days": 30,
+  "working_days": 22,
+  "days_off": 8,
+  "hours_40h_week": 176
+ },
+ {
+  "month": 10,
+  "month_uk": "жовтень",
+  "calendar_days": 31,
+  "working_days": 21,
+  "days_off": 10,
+  "hours_40h_week": 168
+ },
+ {
+  "month": 11,
+  "month_uk": "листопад",
+  "calendar_days": 30,
+  "working_days": 22,
+  "days_off": 8,
+  "hours_40h_week": 176
+ },
+ {
+  "month": 12,
+  "month_uk": "грудень",
+  "calendar_days": 31,
+  "working_days": 23,
+  "days_off": 8,
+  "hours_40h_week": 184
+ }
+]
