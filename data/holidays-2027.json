@@ -1,0 +1,57 @@
+[
+ {
+  "date": "2027-01-01",
+  "name_uk": "Новий рік",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-03-08",
+  "name_uk": "Міжнародний жіночий день",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-05-01",
+  "name_uk": "День праці",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-05-02",
+  "name_uk": "Великдень",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-05-08",
+  "name_uk": "День пам'яті та перемоги над нацизмом",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-06-20",
+  "name_uk": "Трійця",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-06-28",
+  "name_uk": "День Конституції",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-07-15",
+  "name_uk": "День Української Державності",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-08-24",
+  "name_uk": "День Незалежності",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-10-01",
+  "name_uk": "День захисників і захисниць",
+  "day_off_under_martial_law": false
+ },
+ {
+  "date": "2027-12-25",
+  "name_uk": "Різдво Христове",
+  "day_off_under_martial_law": false
+ }
+]
