@@ -8,6 +8,7 @@ Open dataset of Ukrainian tax figures for 2026–2027 (minimum wage, social cont
 groups 1–3, income limits, 2027 tax deadlines, 2027 working days). JSON + CSV, UTF-8.
 
 Дані звірено з [podatkyua.com](https://podatkyua.com/) — там же калькулятори й пояснення з посиланнями на закони.
+Показники 2025–2027 з JS-функціями (npm-стиль) — у сусідньому репозиторії [ukraine-tax-indicators](https://github.com/kraiwen23/ukraine-tax-indicators); тут — ще й календар ФОП, робочі дні та свята 2027.
 Оновлено: 27.12.2026. Ставки 2027 — Закон про Держбюджет-2027 №5119-IX.
 
 ## Головне на 2027 рік
