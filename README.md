@@ -9,7 +9,7 @@ groups 1–3, income limits, 2027 tax deadlines, 2027 working days). JSON + CSV,
 
 Дані звірено з [podatkyua.com](https://podatkyua.com/) — там же калькулятори й пояснення з посиланнями на закони.
 Показники 2025–2027 з JS-функціями (npm-стиль) — у сусідньому репозиторії [ukraine-tax-indicators](https://github.com/kraiwen23/ukraine-tax-indicators); тут — ще й календар ФОП, робочі дні та свята 2027.
-Оновлено: 27.12.2026. Ставки 2027 — Закон про Держбюджет-2027 №5119-IX.
+Оновлено: 31.12.2026. Ставки 2027 — Закон про Держбюджет-2027 №5119-IX.
 
 ## Головне на 2027 рік
 
@@ -23,6 +23,7 @@ groups 1–3, income limits, 2027 tax deadlines, 2027 working days). JSON + CSV,
 | Єдиний податок 3 група | 5% (3% + ПДВ) | [https://podatkyua.com/fop/3-hrupa/](https://podatkyua.com/fop/3-hrupa/) |
 | Військовий збір ФОП 1–2 групи | 954,60 грн/міс | [https://podatkyua.com/viiskovyi-zbir-2027/](https://podatkyua.com/viiskovyi-zbir-2027/) |
 | Ліміт доходу 1 / 2 / 3 група | 1 594 182 / 7 961 364 / 11 140 182 грн | [https://podatkyua.com/fop/limity-2027/](https://podatkyua.com/fop/limity-2027/) |
+| Базова величина для окладів педагогів | 31 500 грн (постанова КМУ №1683 від 30.12.2026) | [https://podatkyua.com/zarplata-vchytelia/](https://podatkyua.com/zarplata-vchytelia/) |
 | Робочих днів у 2027 році | 261 (норма 2 088 год) | [https://podatkyua.com/robochi-dni-2027/](https://podatkyua.com/robochi-dni-2027/) |
 
 ## Файли
