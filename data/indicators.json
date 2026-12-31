@@ -20,6 +20,7 @@
   "income_limit_g1_uah": 1444049,
   "income_limit_g2_uah": 7211598,
   "income_limit_g3_uah": 10091049,
+  "teacher_base_salary_uah": 28885,
   "status": "law",
   "source": "https://podatkyua.com/fop/"
  },
@@ -44,6 +45,7 @@
   "income_limit_g1_uah": 1594182,
   "income_limit_g2_uah": 7961364,
   "income_limit_g3_uah": 11140182,
+  "teacher_base_salary_uah": 31500,
   "status": "law",
   "source": "https://podatkyua.com/2027/"
  }
